@@ -1,37 +1,37 @@
 body {
-  background-color: #edf2f5;
-  color: #263b4a;
+  background-color: #f5eded;
+  color: #4a2626;
 }
 
 header h1 {
-  color: #14324a;
+  color: #4a1414;
 }
 
 nav a {
-  color: #17425e;
+  color: #781f1f;
   font-weight: 600;
 }
 
 nav a:hover {
-  color: #102f45;
+  color: #501313;
 }
 
 nav a:focus-visible {
-  outline: 2px solid #17425e;
+  outline: 2px solid #781f1f;
   outline-offset: 3px;
 }
 
 .card {
-  border-color: #bdcdd6;
-  box-shadow: 0 2px 8px rgb(38 59 74 / 8%);
+  border-color: #d6bdbd;
+  box-shadow: 0 2px 8px rgb(74 38 38 / 8%);
 }
 
 .card h2 {
-  color: #14324a;
+  color: #4a1414;
 }
 
 .list-group-item {
-  background-color: #f5f8fa;
-  border-color: #cbd8df;
-  color: #263b4a;
+  background-color: #faf5f5;
+  border-color: #dfcbcb;
+  color: #4a2626;
 }
