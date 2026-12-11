@@ -1,0 +1,37 @@
+body {
+  background-color: #edf2f5;
+  color: #263b4a;
+}
+
+header h1 {
+  color: #1d4058;
+}
+
+nav a {
+  color: #245c7a;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #173c52;
+}
+
+nav a:focus-visible {
+  outline: 2px solid #245c7a;
+  outline-offset: 3px;
+}
+
+.card {
+  border-color: #bdcdd6;
+  box-shadow: 0 2px 8px rgb(38 59 74 / 8%);
+}
+
+.card h2 {
+  color: #1d4058;
+}
+
+.list-group-item {
+  background-color: #f5f8fa;
+  border-color: #cbd8df;
+  color: #263b4a;
+}
